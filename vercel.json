@@ -1,3 +1,10 @@
 {
-  "framework": "nuxtjs"
+  "framework": "nuxtjs",
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true,
+      "develop": true
+    }
+  }
 }
